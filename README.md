@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Lavanya Rathlavath 👋</h1>
 
 <p align="center">
-  <b>Software Engineer · MPS Software Engineering @ UMBC '26 · Python · Java · Azure · GenAI</b><br/>
+  <b>Software Engineer · MPS Software Engineering @ UMBC · Python · Java · Azure · GenAI</b><br/>
   <i>Building reliable, scalable software — from cloud infrastructure to AI-powered applications</i>
 </p>
 
@@ -15,11 +15,11 @@
 
 ## 🚀 About Me
 
-I'm a Master of Professional Studies in Software Engineering student at the **University of Maryland, Baltimore County** (graduating May 2026), passionate about building software that solves real problems at scale.
+I'm a Master of Professional Studies in Software Engineering graduate from the **University of Maryland, Baltimore County** (May 2026 Graduate), passionate about building software that solves real problems at scale.
 
 - 🔭 Currently working on: **AI-powered applications using LangChain, RAG pipelines, and Azure**
 - 🌱 Learning: **Azure cloud architecture (AZ-204), distributed systems**
-- 👯 Open to: **SWE Internships & New Grad roles (2026)**
+- 👯 Open to: **Full-Time SWE roles — available immediately**
 - 🏆 Certified: **Microsoft Azure Fundamentals (AZ-900)**
 
 ---
@@ -83,7 +83,7 @@ I'm a Master of Professional Studies in Software Engineering student at the **Un
 
 ## 📫 Let's Connect
 
-I'm actively looking for **SWE internships and new grad roles** for 2026 — especially at companies working on cloud infrastructure, developer tools, or AI/ML systems.
+I'm actively looking for **full-time Software Engineer roles** — available immediately — especially at companies working on cloud infrastructure, developer tools, or AI/ML systems.
 
 **Reach me at:** [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN) · [Email](mailto:YOUR-EMAIL)
 
